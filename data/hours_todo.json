@@ -120,14 +120,6 @@
   "dist_m": 254
  },
  {
-  "id": "n603704048",
-  "name": "Starbucks",
-  "kind": "cafe",
-  "website": "https://www.starbucks.co.uk/store-locator/30829-100122/st.-francois",
-  "address": "",
-  "dist_m": 260
- },
- {
   "id": "n6465761092",
   "name": "Galerie d'art Humus",
   "kind": "gallery",
@@ -230,14 +222,6 @@
   "website": "https://lasered.ch/lausanne",
   "address": "Rue Sophie-Mercier 12",
   "dist_m": 418
- },
- {
-  "id": "n4991154622",
-  "name": "Sushi Shop",
-  "kind": "fast_food",
-  "website": "https://www.mysushishop.ch/fr/restaurant/lausanne",
-  "address": "",
-  "dist_m": 423
  },
  {
   "id": "n6105457417",
@@ -414,14 +398,6 @@
   "website": "https://www.deli.social/",
   "address": "Place du Tunnel 11",
   "dist_m": 608
- },
- {
-  "id": "n10682996780",
-  "name": "Sardine",
-  "kind": "restaurant",
-  "website": "https://sardinelausanne.ch",
-  "address": "",
-  "dist_m": 622
  },
  {
   "id": "n11104135656",
@@ -916,6 +892,14 @@
   "name": "Salle 64 - Charles Apothéloz",
   "kind": "theatre",
   "website": "https://www.vidy.ch/fr/une-cite-du-theatre-en-5-salles-et-5-dates/#Salle-64,-Charles-Apoth%C3%A9loz",
+  "address": "",
+  "dist_m": 1784
+ },
+ {
+  "id": "w83926364",
+  "name": "Théâtre Vidy-Lausanne",
+  "kind": "theatre",
+  "website": "http://www.vidy.ch",
   "address": "",
   "dist_m": 1784
  },
