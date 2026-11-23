@@ -1,7 +1,7 @@
 // Generated weekly by scripts/update_data.py from All the Places (CC0), chains' own store data.
 window.CHAIN_HOURS = {
-"ts": "2026-11-16T12:41+00:00",
-"run": "2026-11-07-13-32-32",
+"ts": "2026-11-23T14:32+00:00",
+"run": "2026-11-14-13-32-33",
 "places": {
 "n266499584": {
 "name": "avec",
@@ -9,7 +9,7 @@ window.CHAIN_HOURS = {
 "brand": "avec",
 "spider": "valora",
 "url": "https://bazaar.valoraapis.com/public/stores",
-"collected": "2026-11-13",
+"collected": "2026-11-17",
 "dist_m": 19
 },
 "n266542839": {
@@ -18,7 +18,7 @@ window.CHAIN_HOURS = {
 "brand": "BP",
 "spider": "bp",
 "url": "https://bpretaillocator.geoapp.me/api/v2/locations/nearest_to?lat=46.2580669&lng=6.9454138&limit=50",
-"collected": "2026-11-08",
+"collected": "2026-11-14",
 "dist_m": 25
 },
 "n347672312": {
@@ -27,7 +27,7 @@ window.CHAIN_HOURS = {
 "brand": "BP",
 "spider": "bp",
 "url": "https://bpretaillocator.geoapp.me/api/v2/locations/nearest_to?lat=46.2580669&lng=6.9454138&limit=50",
-"collected": "2026-11-08",
+"collected": "2026-11-14",
 "dist_m": 7
 },
 "n603704048": {
@@ -36,7 +36,7 @@ window.CHAIN_HOURS = {
 "brand": "Starbucks",
 "spider": "starbucks_eu",
 "url": "https://www.starbucks.co.uk/store-locator/30829-100122/st.-francois",
-"collected": "2026-11-12",
+"collected": "2026-11-16",
 "dist_m": 5
 },
 "n603706611": {
@@ -45,7 +45,7 @@ window.CHAIN_HOURS = {
 "brand": "k kiosk",
 "spider": "valora",
 "url": "https://bazaar.valoraapis.com/public/stores",
-"collected": "2026-11-13",
+"collected": "2026-11-17",
 "dist_m": 13
 },
 "n1283828394": {
@@ -54,7 +54,7 @@ window.CHAIN_HOURS = {
 "brand": "Shell",
 "spider": "shell",
 "url": "https://find.shell.com/ch/fuel/13154557-evpass-parking-mon-repos",
-"collected": "2026-11-12",
+"collected": "2026-11-16",
 "dist_m": 32
 },
 "n2464429533": {
@@ -63,7 +63,7 @@ window.CHAIN_HOURS = {
 "brand": "k kiosk",
 "spider": "valora",
 "url": "https://bazaar.valoraapis.com/public/stores",
-"collected": "2026-11-13",
+"collected": "2026-11-17",
 "dist_m": 21
 },
 "n2490794259": {
@@ -72,7 +72,7 @@ window.CHAIN_HOURS = {
 "brand": "Denner",
 "spider": "denner_ch",
 "url": "https://www.denner.ch/de/filialen/1018-lausanne-centre-commercial-du-tunnel~s1145475",
-"collected": "2026-11-08",
+"collected": "2026-11-15",
 "dist_m": 59
 },
 "n2959676972": {
@@ -81,7 +81,7 @@ window.CHAIN_HOURS = {
 "brand": "Sixt",
 "spider": "sixt",
 "url": "https://www.sixt.co.uk/car-hire/switzerland/lausanne/lausanne-city/",
-"collected": "2026-11-12",
+"collected": "2026-11-16",
 "dist_m": 28
 },
 "n4991154622": {
@@ -90,7 +90,7 @@ window.CHAIN_HOURS = {
 "brand": "Sushi Shop",
 "spider": "sushi_shop",
 "url": "https://www.mysushishop.ch/fr/restaurant/lausanne",
-"collected": "2026-11-12",
+"collected": "2026-11-17",
 "dist_m": 23
 },
 "n5098287125": {
@@ -99,7 +99,7 @@ window.CHAIN_HOURS = {
 "brand": "Denner",
 "spider": "denner_ch",
 "url": "https://www.denner.ch/de/filialen/1066-epalinges-centre-croix-blanche~s1145127",
-"collected": "2026-11-08",
+"collected": "2026-11-15",
 "dist_m": 3
 },
 "n5670155894": {
@@ -108,7 +108,7 @@ window.CHAIN_HOURS = {
 "brand": "Hertz",
 "spider": "hertz",
 "url": "https://www.hertz.com/us/en/location/Switzerland/Lausanne/QLSC61",
-"collected": "2026-11-09",
+"collected": "2026-11-15",
 "dist_m": 28
 },
 "n7456988129": {
@@ -117,7 +117,7 @@ window.CHAIN_HOURS = {
 "brand": "k kiosk",
 "spider": "valora",
 "url": "https://bazaar.valoraapis.com/public/stores",
-"collected": "2026-11-13",
+"collected": "2026-11-17",
 "dist_m": 2
 },
 "n9397788760": {
@@ -126,7 +126,7 @@ window.CHAIN_HOURS = {
 "brand": "Brezelkönig",
 "spider": "valora",
 "url": "https://bazaar.valoraapis.com/public/stores",
-"collected": "2026-11-13",
+"collected": "2026-11-17",
 "dist_m": 19
 },
 "n9537680817": {
@@ -135,17 +135,17 @@ window.CHAIN_HOURS = {
 "brand": "update Fitness",
 "spider": "update_fitness_ch",
 "url": "https://www.update-fitness.ch/lausanne-chauderon/",
-"collected": "2026-11-13",
+"collected": "2026-11-17",
 "dist_m": 35
 },
 "n10166069166": {
 "name": "Migros Take Away",
-"oh": "Mo-Th 07:30-19:00; Fr 07:30-20:30; Sa 07:30-18:00",
-"brand": "Migros Café",
-"spider": "migros_ch",
-"url": "https://api.migros.ch/migros/sales/branches/v1/graphql",
-"collected": "2026-11-11",
-"dist_m": 75
+"oh": "Mo-Th 08:00-19:00; Fr 08:00-20:30; Sa 08:00-18:00; Su closed",
+"brand": "Migros",
+"spider": "swiss_post_ch",
+"url": "https://places.post.ch/de/001PST_0017456",
+"collected": "2026-11-17",
+"dist_m": 66
 },
 "n11859336903": {
 "name": "Brezelkönig",
@@ -153,7 +153,7 @@ window.CHAIN_HOURS = {
 "brand": "Brezelkönig",
 "spider": "valora",
 "url": "https://bazaar.valoraapis.com/public/stores",
-"collected": "2026-11-13",
+"collected": "2026-11-17",
 "dist_m": 15
 },
 "n14079788701": {
@@ -162,7 +162,7 @@ window.CHAIN_HOURS = {
 "brand": "Migros",
 "spider": "migros_ch",
 "url": "https://api.migros.ch/migros/sales/branches/v1/graphql",
-"collected": "2026-11-11",
+"collected": "2026-11-16",
 "dist_m": 87
 },
 "w46929355": {
@@ -171,7 +171,7 @@ window.CHAIN_HOURS = {
 "brand": "Denner",
 "spider": "denner_ch",
 "url": "https://www.denner.ch/de/filialen/1018-lausanne-centre-du-pont-des-sauges~s1144915",
-"collected": "2026-11-08",
+"collected": "2026-11-15",
 "dist_m": 9
 },
 "w86260791": {
@@ -180,7 +180,7 @@ window.CHAIN_HOURS = {
 "brand": "BP",
 "spider": "bp",
 "url": "https://bpretaillocator.geoapp.me/api/v2/locations/nearest_to?lat=46.2580669&lng=6.9454138&limit=50",
-"collected": "2026-11-08",
+"collected": "2026-11-14",
 "dist_m": 11
 },
 "w94081008": {
@@ -189,7 +189,7 @@ window.CHAIN_HOURS = {
 "brand": "Shell",
 "spider": "shell",
 "url": "https://find.shell.com/ch/fuel/10023774-shell-pully-port",
-"collected": "2026-11-12",
+"collected": "2026-11-16",
 "dist_m": 2
 },
 "w110286735": {
@@ -198,7 +198,7 @@ window.CHAIN_HOURS = {
 "brand": "Migros",
 "spider": "migros_ch",
 "url": "https://api.migros.ch/migros/sales/branches/v1/graphql",
-"collected": "2026-11-11",
+"collected": "2026-11-16",
 "dist_m": 30
 },
 "w237267234": {
@@ -207,7 +207,7 @@ window.CHAIN_HOURS = {
 "brand": "Denner",
 "spider": "denner_ch",
 "url": "https://www.denner.ch/de/filialen/1020-renens-vd~s1144936",
-"collected": "2026-11-08",
+"collected": "2026-11-15",
 "dist_m": 11
 },
 "w465394110": {
@@ -216,7 +216,7 @@ window.CHAIN_HOURS = {
 "brand": "Denner",
 "spider": "denner_ch",
 "url": "https://www.denner.ch/de/filialen/1010-lausanne~s1145696",
-"collected": "2026-11-08",
+"collected": "2026-11-15",
 "dist_m": 4
 },
 "w780266081": {
@@ -225,7 +225,7 @@ window.CHAIN_HOURS = {
 "brand": "k kiosk",
 "spider": "valora",
 "url": "https://bazaar.valoraapis.com/public/stores",
-"collected": "2026-11-13",
+"collected": "2026-11-17",
 "dist_m": 92
 },
 "w780266083": {
@@ -234,7 +234,7 @@ window.CHAIN_HOURS = {
 "brand": "Denner",
 "spider": "denner_ch",
 "url": "https://www.denner.ch/de/filialen/1032-romanel-s-lausanne-centre-commerciale~s1145816",
-"collected": "2026-11-08",
+"collected": "2026-11-15",
 "dist_m": 27
 },
 "w780266098": {
@@ -243,7 +243,7 @@ window.CHAIN_HOURS = {
 "brand": "Florissimo",
 "spider": "migros_ch",
 "url": "https://api.migros.ch/migros/sales/branches/v1/graphql",
-"collected": "2026-11-11",
+"collected": "2026-11-16",
 "dist_m": 99
 },
 "w780266103": {
@@ -252,7 +252,7 @@ window.CHAIN_HOURS = {
 "brand": "Migros Café",
 "spider": "migros_ch",
 "url": "https://api.migros.ch/migros/sales/branches/v1/graphql",
-"collected": "2026-11-11",
+"collected": "2026-11-16",
 "dist_m": 72
 }
 }
