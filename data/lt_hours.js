@@ -1,7 +1,7 @@
 // Generated monthly by scripts/fetch_lausanne_tourisme.py from Lausanne Tourisme listings
 // (https://www.lausanne-tourisme.ch). Keyed by OpenStreetMap id. Used only where OpenStreetMap has no hours.
 window.LT_HOURS = {
-"ts": "2026-11-08T18:00+00:00",
+"ts": "2026-12-04T06:31+00:00",
 "places": {
 "n299029320": {
 "name": "Pharmacie de Montelly",
@@ -135,6 +135,12 @@ window.LT_HOURS = {
 "oh": "Mo-Sa 09:00-22:00; Su off",
 "url": "https://www.lausanne-tourisme.ch/fr/decouvrir/farmacia-angelucci/"
 },
+"n1230801026": {
+"name": "Planet Bowl",
+"lt_name": "Planet Bowl",
+"oh": "Mo-Sa 09:00-21:00; Su 17:00-21:00",
+"url": "https://www.lausanne-tourisme.ch/fr/decouvrir/planet-bowl/"
+},
 "n1244887747": {
 "name": "MGM",
 "lt_name": "MGM Café",
@@ -182,6 +188,12 @@ window.LT_HOURS = {
 "lt_name": "Librairie Basta!",
 "oh": "Mo off; Tu-Fr 10:00-18:30; Sa 10:00-17:00; Su off",
 "url": "https://www.lausanne-tourisme.ch/fr/decouvrir/librairie-basta/"
+},
+"n1275937401": {
+"name": "Le Théâtre",
+"lt_name": "Restaurant du Théâtre",
+"oh": "Mo-Sa 10:00-15:00,18:30-23:00; Su off",
+"url": "https://www.lausanne-tourisme.ch/fr/decouvrir/restaurant-du-theatre/"
 },
 "n1276218812": {
 "name": "Le Java",
@@ -237,6 +249,12 @@ window.LT_HOURS = {
 "oh": "Mo-Fr 08:00-24:00; Sa,Su 09:00-24:00",
 "url": "https://www.lausanne-tourisme.ch/fr/decouvrir/cafe-de-grancy/"
 },
+"n1541546045": {
+"name": "Café du Grütli",
+"lt_name": "Café du Grütli",
+"oh": "Mo-Fr 10:00-14:30,18:30-23:00; Sa 10:00-15:00,18:30-23:00; Su off",
+"url": "https://www.lausanne-tourisme.ch/fr/decouvrir/cafe-du-grutli/"
+},
 "n1552749724": {
 "name": "Maison tricot",
 "lt_name": "Maison Loulou",
@@ -272,6 +290,12 @@ window.LT_HOURS = {
 "lt_name": "Laxmi",
 "oh": "Mo-Sa 11:30-14:00,18:30-23:00; Su 18:30-23:00",
 "url": "https://www.lausanne-tourisme.ch/fr/decouvrir/laxmi/"
+},
+"n1750112994": {
+"name": "Boulangerie Grin & Cie",
+"lt_name": "Boulangerie Grin",
+"oh": "Mo off; Tu-Fr 07:45-19:00; Sa 08:00-16:00; Su 08:00-17:00",
+"url": "https://www.lausanne-tourisme.ch/fr/decouvrir/boulangerie-grin/"
 },
 "n1752259173": {
 "name": "Manor",
@@ -363,6 +387,12 @@ window.LT_HOURS = {
 "oh": "Mo off; Tu-Fr 12:00-14:00,19:00-24:00; Sa 19:00-24:00; Su off",
 "url": "https://www.lausanne-tourisme.ch/fr/decouvrir/restaurant-du-vieux-lausanne/"
 },
+"n2850365213": {
+"name": "St.Paul",
+"lt_name": "Ristorante St Paul",
+"oh": "Mo off; Tu-Fr 10:00-14:45,17:45-24:00; Sa 17:45-24:00; Su off",
+"url": "https://www.lausanne-tourisme.ch/fr/decouvrir/ristorante-st-paul/"
+},
 "n2961348214": {
 "name": "Taco's Bar",
 "lt_name": "Taco's Bar",
@@ -410,6 +440,12 @@ window.LT_HOURS = {
 "lt_name": "Thaï au lac",
 "oh": "Mo-Fr 11:30-14:30,18:30-23:00; Sa,Su 11:30-23:00",
 "url": "https://www.lausanne-tourisme.ch/fr/decouvrir/thai-au-lac/"
+},
+"n3233153499": {
+"name": "Café de Prélaz",
+"lt_name": "Café de Prélaz",
+"oh": "Mo,Tu 08:00-16:00; We-Fr 08:00-23:00; Sa 09:00-23:00; Su 09:00-16:00",
+"url": "https://www.lausanne-tourisme.ch/fr/decouvrir/cafe-de-prelaz/"
 },
 "n3271076966": {
 "name": "Brasserie Saint-Laurent",
@@ -513,6 +549,12 @@ window.LT_HOURS = {
 "oh": "Mo-We 17:00-23:00; Th-Sa 17:00-24:00; Su off",
 "url": "https://www.lausanne-tourisme.ch/fr/decouvrir/la-station/"
 },
+"n4472748980": {
+"name": "La Brouette",
+"lt_name": "La Brouette",
+"oh": "Mo off; Tu,We 16:30-19:30; Th off; Fr 16:30-19:30; Sa 10:30-13:00,14:00-19:30; Su off",
+"url": "https://www.lausanne-tourisme.ch/fr/decouvrir/la-brouette/"
+},
 "n4768063722": {
 "name": "Le Pointu",
 "lt_name": "Le Pointu",
@@ -561,6 +603,12 @@ window.LT_HOURS = {
 "oh": "Mo off; Tu-Fr 12:00-14:00,17:30-22:00; Sa,Su 17:30-22:00",
 "url": "https://www.lausanne-tourisme.ch/fr/decouvrir/slice-pizza/"
 },
+"n5416187622": {
+"name": "La Luigia",
+"lt_name": "Luigia",
+"oh": "Mo-Th 11:30-14:00,18:30-23:00; Fr 11:30-14:00,18:30-23:30; Sa 12:00-23:30; Su 12:00-22:30",
+"url": "https://www.lausanne-tourisme.ch/fr/decouvrir/luigia/"
+},
 "n5524729046": {
 "name": "Le Vestibule",
 "lt_name": "Le Vestibule",
@@ -588,7 +636,7 @@ window.LT_HOURS = {
 "n5651561579": {
 "name": "Naruto",
 "lt_name": "Naruto",
-"oh": "Mo,Tu 11:00-14:00,18:00-22:00; We-Sa 11:00-14:00,18:00-22:30; Su 11:00-14:00,18:00-22:00",
+"oh": "Mo,Tu 11:00-22:00; We-Sa 11:00-22:30; Su 12:00-22:00",
 "url": "https://www.lausanne-tourisme.ch/fr/decouvrir/naruto/"
 },
 "n5651562234": {
@@ -657,12 +705,6 @@ window.LT_HOURS = {
 "oh": "Mo-Sa 10:00-14:00,18:30-24:00; Su off",
 "url": "https://www.lausanne-tourisme.ch/fr/decouvrir/magna-grecia/"
 },
-"n5949713428": {
-"name": "The Green Van Company",
-"lt_name": "The Green Van Company",
-"oh": "Mo-Th 11:00-22:30; Fr,Sa 11:00-23:00; Su 11:00-22:30",
-"url": "https://www.lausanne-tourisme.ch/fr/decouvrir/the-green-van-company/"
-},
 "n5949713429": {
 "name": "Barberousse",
 "lt_name": "Barberousse",
@@ -674,6 +716,12 @@ window.LT_HOURS = {
 "lt_name": "Uchitomi",
 "oh": "Mo-Fr 10:00-19:00; Sa 09:00-18:00; Su off",
 "url": "https://www.lausanne-tourisme.ch/fr/decouvrir/uchitomi/"
+},
+"n6254262886": {
+"name": "La Grappe D’or",
+"lt_name": "La Grappe d’Or",
+"oh": "Mo off; Tu-Fr 11:00-01:00; Sa 17:30-01:00; Su off",
+"url": "https://www.lausanne-tourisme.ch/fr/decouvrir/la-grappe-dor/"
 },
 "n6344959572": {
 "name": "La Mise en Bière",
@@ -963,6 +1011,12 @@ window.LT_HOURS = {
 "oh": "Mo-Fr 07:30-17:00; Sa 09:00-17:00; Su 09:00-16:00",
 "url": "https://www.lausanne-tourisme.ch/fr/decouvrir/ordinary-man-coffee-food-art/"
 },
+"n9883538812": {
+"name": "Domani Pizza",
+"lt_name": "Domani Pizza",
+"oh": "Mo-Th 11:00-14:00,17:00-21:30; Fr,Sa 11:00-21:30; Su 18:00-21:30",
+"url": "https://www.lausanne-tourisme.ch/fr/decouvrir/domani-pizza/"
+},
 "n9906956319": {
 "name": "Monco'Pain Boulanger",
 "lt_name": "Monco'Pain",
@@ -1035,6 +1089,12 @@ window.LT_HOURS = {
 "oh": "Mo-Fr 09:00-18:30; Sa 07:00-17:00; Su off",
 "url": "https://www.lausanne-tourisme.ch/fr/decouvrir/la-ferme-vaudoise/"
 },
+"n10682996780": {
+"name": "Jacques Restaurant",
+"lt_name": "Jacques Restaurant",
+"oh": "Mo off; Tu-Sa 12:00-15:00,19:00-24:00; Su off",
+"url": "https://www.lausanne-tourisme.ch/fr/decouvrir/jacques-restaurant/"
+},
 "n10686375195": {
 "name": "La Buvette",
 "lt_name": "La Buvette Vaudoise",
@@ -1053,6 +1113,12 @@ window.LT_HOURS = {
 "oh": "Mo 18:00-23:00; Tu-Th 11:30-14:00,18:00-23:00; Fr 11:30-14:00,18:00-24:00; Sa 18:00-23:00; Su off",
 "url": "https://www.lausanne-tourisme.ch/fr/decouvrir/la-esquina/"
 },
+"n11164802200": {
+"name": "La Muette – espaces littéraires",
+"lt_name": "La Muette — espaces littéraires",
+"oh": "Mo off; Tu-Fr 14:00-18:00; Sa,Su 11:00-18:00",
+"url": "https://www.lausanne-tourisme.ch/fr/decouvrir/la-muette/"
+},
 "n11187531927": {
 "name": "Le Fraisier",
 "lt_name": "Le Fraisier",
@@ -1065,17 +1131,35 @@ window.LT_HOURS = {
 "oh": "Mo off; Tu-Fr 11:45-14:45,18:30-23:00; Sa 12:00-15:00,19:00-23:30; Su off",
 "url": "https://www.lausanne-tourisme.ch/fr/decouvrir/nau-restaurant/"
 },
+"n11375339601": {
+"name": "Black Market Ramen",
+"lt_name": "Black Market Ramen",
+"oh": "Mo off; Tu-Sa 11:30-14:30,17:30-21:00; Su off",
+"url": "https://www.lausanne-tourisme.ch/fr/decouvrir/black-market-ramen/"
+},
 "n11432111355": {
 "name": "Bạn",
 "lt_name": "Bạn Restaurant",
 "oh": "Mo-Fr 11:30-14:30,18:30-23:00; Sa 11:30-15:00,18:30-23:30; Su off",
 "url": "https://www.lausanne-tourisme.ch/fr/decouvrir/ban-restaurant/"
 },
+"n11465304771": {
+"name": "Favarger",
+"lt_name": "Favarger",
+"oh": "Mo-Sa 10:00-19:00; Su off",
+"url": "https://www.lausanne-tourisme.ch/fr/decouvrir/favarger/"
+},
 "n11500669861": {
 "name": "Pyxis Café",
 "lt_name": "Pyxis",
 "oh": "Mo-We 08:00-14:00; Th,Fr 08:00-14:00,16:30-23:00; Sa,Su off",
 "url": "https://www.lausanne-tourisme.ch/fr/decouvrir/pyxis/"
+},
+"n11597487413": {
+"name": "Histoire sans Faim",
+"lt_name": "Histoire Sans Faim",
+"oh": "Mo-Fr 08:30-23:00; Sa,Su 09:30-23:00",
+"url": "https://www.lausanne-tourisme.ch/fr/decouvrir/histoire-sans-faim/"
 },
 "n11607495169": {
 "name": "Elssi Pâtisserie",
@@ -1154,6 +1238,18 @@ window.LT_HOURS = {
 "lt_name": "Food Halle 15",
 "oh": "Mo-Th 09:00-24:00; Fr,Sa 09:00-02:00; Su 09:00-23:00",
 "url": "https://www.lausanne-tourisme.ch/fr/decouvrir/food-halle-15/"
+},
+"n12186236001": {
+"name": "Beef'Or",
+"lt_name": "Beef'Or",
+"oh": "Mo-Th 11:30-15:00,18:30-23:30; Fr 11:30-15:00,17:00-23:30; Sa 11:30-24:00; Su 11:30-23:30",
+"url": "https://www.lausanne-tourisme.ch/fr/decouvrir/beefor/"
+},
+"n12287523938": {
+"name": "Acarré",
+"lt_name": "Acarré",
+"oh": "Mo off; Tu-Fr 07:00-18:30; Sa 07:00-17:30; Su 07:30-14:30",
+"url": "https://www.lausanne-tourisme.ch/fr/decouvrir/acarre/"
 },
 "n12341071783": {
 "name": "Ponti",
@@ -1239,12 +1335,6 @@ window.LT_HOURS = {
 "oh": "Mo 11:00-18:00; Tu-Th 10:00-21:00; Fr 10:00-22:00; Sa 09:00-22:00; Su 10:00-19:00",
 "url": "https://www.lausanne-tourisme.ch/fr/decouvrir/au-palais-des-douceurs/"
 },
-"n13196229614": {
-"name": "Plateforme 10 (3 musées)",
-"lt_name": "Plateforme 10",
-"oh": "Mo-We 10:00-18:00; Th 10:00-20:00; Fr-Su 10:00-18:00",
-"url": "https://www.lausanne-tourisme.ch/fr/decouvrir/plateforme-10/"
-},
 "n13196265987": {
 "name": "Café Beau-Rivage",
 "lt_name": "Café Beau-Rivage",
@@ -1253,9 +1343,9 @@ window.LT_HOURS = {
 },
 "n13196318804": {
 "name": "Restaurant du Musée Olympique (TOM Café)",
-"lt_name": "Restaurant du Musée Olympique",
+"lt_name": "Le Musée Olympique",
 "oh": "Mo off; Tu-Su 09:00-18:00",
-"url": "https://www.lausanne-tourisme.ch/fr/decouvrir/restaurant-du-musee-olympique/"
+"url": "https://www.lausanne-tourisme.ch/fr/decouvrir/le-musee-olympique/"
 },
 "n13228102939": {
 "name": "Golden India",
@@ -1299,6 +1389,12 @@ window.LT_HOURS = {
 "oh": "Mo-Fr 09:30-14:45,18:00-24:00; Sa,Su off",
 "url": "https://www.lausanne-tourisme.ch/fr/decouvrir/ristorante-amici/"
 },
+"n13550918809": {
+"name": "Musée romain de Lausanne-Vidy",
+"lt_name": "Musée romain de Lausanne-Vidy",
+"oh": "Mo off; Tu-Su 11:00-18:00",
+"url": "https://www.lausanne-tourisme.ch/fr/decouvrir/musee-romain-lausanne-vidy/"
+},
 "n13725443345": {
 "name": "Mounira par Man'ouchy",
 "lt_name": "Mounira par Man'ouchy",
@@ -1316,6 +1412,12 @@ window.LT_HOURS = {
 "lt_name": "Café Contemplation",
 "oh": "Mo,Tu off; We-Fr 07:30-16:00; Sa,Su 09:00-17:00",
 "url": "https://www.lausanne-tourisme.ch/fr/decouvrir/cafe-contemplation/"
+},
+"n13844816401": {
+"name": "The Sweet Sage",
+"lt_name": "The Sweet Sage",
+"oh": "Mo-Fr 10:00-19:00; Sa 09:00-18:00; Su 11:00-17:00",
+"url": "https://www.lausanne-tourisme.ch/fr/decouvrir/the-sweet-sage/"
 },
 "n13972341101": {
 "name": "Café Contemplation",
@@ -1385,9 +1487,9 @@ window.LT_HOURS = {
 },
 "w44784574": {
 "name": "Musée Olympique",
-"lt_name": "Restaurant du Musée Olympique",
+"lt_name": "Le Musée Olympique",
 "oh": "Mo off; Tu-Su 09:00-18:00",
-"url": "https://www.lausanne-tourisme.ch/fr/decouvrir/restaurant-du-musee-olympique/"
+"url": "https://www.lausanne-tourisme.ch/fr/decouvrir/le-musee-olympique/"
 },
 "w46612740": {
 "name": "Restaurant Le Milan",
