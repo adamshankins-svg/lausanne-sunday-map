@@ -8,6 +8,14 @@
   "dist_m": 50
  },
  {
+  "id": "n5727243623",
+  "name": "Mealz",
+  "kind": "fast_food",
+  "website": "https://www.mealz.ch/restaurants/lausanne-centre",
+  "address": "Rue Grand-Saint-Jean 5",
+  "dist_m": 121
+ },
+ {
   "id": "n6464693670",
   "name": "MadHouse",
   "kind": "bar",
@@ -70,14 +78,6 @@
   "website": "https://www.eat-me.ch/",
   "address": "",
   "dist_m": 215
- },
- {
-  "id": "n12042198550",
-  "name": "Mangiobevo",
-  "kind": "deli",
-  "website": "https://mangiobevo.ch/",
-  "address": "",
-  "dist_m": 220
  },
  {
   "id": "n11836600734",
